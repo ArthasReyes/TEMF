@@ -4,23 +4,17 @@ class SimuladorEspejos extends HTMLElement {
       <div style="font-family: system-ui, sans-serif; max-width: 750px; margin: auto; text-align: center; color: #333;">
         <div style="display: flex; gap: 15px; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 12px; font-size: 14px; background: #f8f9fa; padding: 12px; border-radius: 8px; border: 1px solid #e9ecef;">
           <label style="display: flex; align-items: center; gap: 4px;">
-            <b>Espejo:</b>
-            <select id="tipoEspejo" style="padding: 4px 8px; border-radius: 4px; border: 1px solid #ccc;">
-              <option value="plano">Plano (Fase 1)</option>
-            </select>
-          </label>
-          <label style="display: flex; align-items: center; gap: 4px;">
             <b>Rayos:</b>
             <select id="tipoRayos" style="padding: 4px 8px; border-radius: 4px; border: 1px solid #ccc;">
-              <option value="notables">Rayos Notables</option>
-              <option value="multiples">Múltiples Rayos</option>
+              <option value="multiples" selected>Múltiples Rayos</option>  
+              <option value="notables">Rayos Notables</option>  
             </select>
           </label>
           <label style="display: flex; align-items: center; gap: 4px; cursor: pointer;">
-            <input type="checkbox" id="chkReflejados" checked /> Reflejados
+            <input type="checkbox" id="chkReflejados" /> Reflejados
           </label>
           <label style="display: flex; align-items: center; gap: 4px; cursor: pointer;">
-            <input type="checkbox" id="chkProyectados" checked /> Proyectados
+            <input type="checkbox" id="chkProyectados"/> Proyectados
           </label>
         </div>
         <canvas width="750" height="400" style="border: 1px solid #ccc; border-radius: 8px; background-color: #ffffff;"></canvas>

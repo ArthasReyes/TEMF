@@ -15,17 +15,212 @@
     <img class="logo" src="../logo.png" alt="Logo Institución"/>
     <div class="slides">
         <section class="bg-cover">
-            <img class="r-stretch" src="assets/difraccion.png"/>
-            <h3>Luz</h3>
+            <img class="r-stretch" src="assets/portada.png"/>
+            <h3>Óptica</h3>
         </section>
-
         <section>
             <h3>Objetivo</h3>
-            <p>Explicar la formación de imágenes en espejos a partir de la reflexión de la luz.</p>
+            <p>Explicar fenómenos luminosos, como la reflexión, la refracción, la interferencia y el efecto Doppler, entre otros, por medio de la experimentación y el uso de modelos, considerando:</p>
+            <ul>
+                <li>La formación de imágenes (espejos y lentes).</li>
+                <li>La formación de colores (difracción, colores primarios y secundarios, filtros).</li>
+            </ul>            
+        </section>
+
+        <section class="bg-cover">
+            <img class="r-stretch" src="assets/espejo.png"/>
+            <h3>Óptica Geométrica - Espejos</h3>
+        </section>
+
+        <section>Óptica Geometríca</section>
+        <section>
+            <div class="two-cols">
+                <div class="left-col">
+                    <img src="assets/espejo_largo.png" style="height:500px">
+                </div>
+                <div class="right-col">
+                    <img src="assets/espejo_achicar.png" style="height:500px">
+                </div>
+            </div>
+            <p>Cuando te miras al espejo ¿cómo puedes saber si te ves tu mismo o una imagen distorsionada de ti?</p>
         </section>
         <section>
-           <simulador-espejos></simulador-espejos>
+            <div class="two-cols">
+                <div class="right-col">
+                    <img src="assets/varios_rayos.png">
+                    <p>Un objeto es visible para nosotros porque rayos de luz chocan en ellos y rebotan en todas las direcciones como si fueran una fuente de luz</p>
+                </div>
+                <div class="left-col">
+                    <img src="assets/ojo.png">
+                    <p>Los rayos que logran entrar a nuestro ojo, chocando la retina son los que producen la imagen que vemos</p>
+                </div>    
+            </div>
         </section>
+        <section><h2>¿Qué superficies nos permiten ver el reflejo de un objeto sobre una superficie?<br>¿Qué tienen en común?</h2></section>
+        <section>
+            <div class="two-cols">
+                <div class="right-col">
+                    <img src="assets/reflejo_especular.png">
+                    <p>Reflejo especular: Vemos exactamente el objeto en la superficie</p>
+                </div>
+                <div class="left-col">
+                    <img src="assets/reflejo_difuso.png">
+                    <p>Reflejo difuso: Vemos una forma irreconocible</p>
+                </div>    
+            </div>
+        </section>
+        <section>
+            <div class="two-cols">
+                <div class="right-col">
+                    <img src="assets/superficie_especular.png">
+                    <p>Superficie especular: Los rayos paralelos se reflejan paralelamente</p>
+                </div>
+                <div class="left-col">
+                    <img src="assets/superficie_difusa.png">
+                    <p>Reflejo difuso: Los rayos paralelos se reflejan en distintas direcciones</p>
+                </div>   
+            </div>
+        </section>
+        <section>
+            <p>La superficie especular más conocida es el <a target="_blank" href="https://www.youtube.com/watch?v=gYXTbTYyiY0">espejo</a>. </p>
+            <div class="two-cols">
+                <div class="right-col">
+                    <img src="assets/espejo_plano.png" style="height:300px">
+                    <p>Espejo plano</p>
+                </div>
+                <div class="left-col">
+                    <img src="assets/espejo_esferico.png" style="height:300px">
+                    <p>Espejo esférico</p>
+                </div>   
+            </div>
+            <p>Solo trabajaremos dos tipos asociadas a cortes del plano y esferas</p>
+        </section>
+        <section>
+            <img src="assets/espejo_plano.png" style="height:500px">
+            <h1>Espejo plano</h1>
+        </section>
+        <section>
+            <p>En tu guía <a target="_blank" href="assets/formacion_de_imagenes.pdf">"Formación de imágenes"</a> registra el caso en que múltiples rayos rebotan en el espejo ¿Cómo se reflejan?¿Qué tienen en común los rayos reflejados? (Utiliza regla y transportador para encontrar sus reflejos)</p>
+            <simulador-espejos></simulador-espejos></section>
+        <section>
+            <p>En tu celular ingresa al simulador <a href="https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_all.html?locale=es">Phet óptica geométrica</a> en espejos y selecciona el plano. 
+                <br> Observa la diferencia entre lanzar rayos marginales, principales (o notables), y varios.</p>
+            <iframe class="r-stretch" data-src="https://phet.colorado.edu/sims/html/geometric-optics/latest/geometric-optics_all.html?locale=es" width="800" height="600" style="border:0px;" allowfullscreen></iframe>
+        </section>
+        <section>
+            <h3>Características de la imagen (NO COPIE, están en su guía)</h3>
+            <ul>
+                <li>Tamaño: Puede ser más pequeña, igual o más grande.</li>
+                <li>Orientación: Puede estar derecha o invertida (rotada 180°)</li>
+                <li>Naturaleza: Real (Unión de los rayos) o Virtual (unión de la proyección de los rayos)</li>
+            </ul>
+        </section>
+        <section>
+            <h3>Imagen de un espejo plano</h3>
+            <p>La imagen es igual, derecha y virtual</p>
+            <img src="assets/imagen_espejo_plano.png">
+        </section>
+        <section>
+            <img src="assets/espejo_esferico.png" style="height:500px">
+            <h1>Espejo esférico</h1>
+        </section>
+        <section>
+            <p>Llamamos espejo esférico a cortes del cascaron de una esfera</p>
+            <p>Si lo vemos por dentro de la esfera se denomina <b>espejo cóncavo</b>,<br> si lo miramos por fuera de la esfera se denomina <b>convexo</b></p>
+            <img src="assets/rayos_paralelos.png">
+        </section>
+        <section>
+            <p>La razón de que se estudien los espejos esféricos es por su propiedad de encontrar el foco, este se encuentra en el punto medio entre el centro de la circunferencia y el vértice del espejo.</p>
+            <iframe class="r-stretch" data-src="https://phydemo.app/ray-optics/simulator/?es#XQAAAAKDAAAAAAAAAABCKcrGU8hqLFnpmU9EnTFrVjlQuHiP9Y30xRLJ53U7Paz6ugLA_eh81CMyrTjg8NJRe9S8tnjKG8fQ2rNSmrCtmis06oUID8-oPT9GAtx32SKxWNwUfqYLTGu_tncqw0ZNrytJcb_4BTOI9yH__6P1QAA" width="800" height="600" style="border:0px;" allowfullscreen></iframe>
+        </section>
+        <section>
+            Actividad: En su guía 
+            <ul>
+                <li>Describa que tienen en común los rayos paralelos al eje óptico.</li> 
+                <li>Grafique la situación</li>
+                <li>Defina este patrón con el nombre FOCO</li>  
+            </ul> 
+        </section>
+        <section>
+            <h3>Reflexión en el espejo esférico</h3>
+            Al igual que el espejo plano, hay 3 normas que seguir en un espejo esférico.
+            <ul>
+                <li>Un rayo paralelo al eje óptico, se refleja pasando por el foco</li>
+                <li>Un rayo que cae en el vértice, se refleja con el mismo ángulo respecto al eje óptico</li>
+                <li>Un rayo que pasa por el foco, se refleja paralelo al eje óptico</li>
+            </ul>
+        </section>
+        
+
+        <section><h3>Reflexión en el espejo esférico</h3><img src="assets/imagen_esferico.png"></section>
+        <section>
+            Actividad: En su guía, y con la ayuda del simulador de phet, 
+            realiza los 6 casos que aparecen en tu guía,
+            indicando la ubicación del objeto, y lanzando los rayos notables.
+            <div class="two-cols">
+                <div class="right-col">
+                    <h3>Espejo Cóncavo</h3>
+                    <ul>
+                        <li>Ubicado entre el foco y el vértice</li>
+                        <li>Ubicado sobre el foco</li>
+                        <li>Ubicado entre el foco y el centro</li>
+                        <li>Ubicado sobre el centro </li>
+                        <li>Ubicado más allá del centro</li>
+                    </ul>
+                </div>
+                <div class="left-col">
+                    <h3>Espejo Convexo</h3>
+                    <ul>
+                        <li>Ubicado en su lado</li>
+                    </ul>
+
+                </div>   
+            </div>
+
+        </section>
+        <section>
+            <h3>Caracteristicas de la imagen</h3>
+            Para cada uno de los anteriores casos, resuma las caracteristicas de las imágenes en su guía
+            <img src="assets/resumen.png">
+        </section>
+        <section>
+            
+
+                    <h3>Recuerde</h3>
+                    <ol>
+                        <li>Dibujar la circunferencia del tamaño pedido</li>
+                        <li>Dibujar el eje óptico, y encontrar los puntos O, V y Foco sobre este</li>
+                        <li>Determinar si piden espejo cóncavo o convexo, y dibujar el objeto midiendo desde el vértice del espejo<br> Si dicen a 5cm del espejo es a 5cm del vértice</li>
+                        <li>Lanzar los rayos notables: Si va al foco, se refleja paralelo, si va paralelo se refleja al foco, si va al vértice rebota con el mismo ángulo.</li>
+                        <li>Si los rebotes se unen es una imagen real, si no se unen, hay que proyectar los rayos detrás del espejo y es una imagen virtual</li>
+                        <li>Medir tamaño y ver orientación para comparar con el objeto inicial</li>
+                    </ol>
+
+
+        </section>
+        <section><p>Actividad: Para los siguientes objetos ubicados frente al espejo indique donde está la imagen y sus características</p>
+
+                    <ul>
+                        <li>Espejo cóncavo de radio 5cm, ubicamos el objeto a 8cm del espejo.</li>
+                        <li>Espejo cóncavo de radio 3cm, ubicamos el objeto a 1cm del espejo.</li>
+                        <li>Espejo cóncavo de radio 4cm, ubicamos el objeto a 4cm del espejo.</li>
+                        <li>Espejo cóncavo de radio 5cm, ubicamos el objeto a 2.5cm del espejo.</li>
+                        <li>Realice un diagrama en el que la imagen es invertida</li>
+                        <li>Realice un diagrama en el que la imagen es más grande</li>
+                        <li>Realice un diagrama en el que la imagen es más grande e invertida</li>
+                    </ul></section>
+    
+        <section class="bg-cover">
+            <img class="r-stretch" src="assets/difraccion.png"/>
+            <h3>Pŕoximamente <br> Óptica geométrica - Lentes</h3>
+        </section>
+
+        <section class="bg-cover">
+            <img class="r-stretch" src="assets/difraccion.png"/>
+            <h3>Próximamente - Formación de colores</h3>
+        </section>
+        
+    
     </div>
     </div>
     <!-- Scripts -->
